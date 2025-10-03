@@ -1,0 +1,53 @@
+/*Ejercicio 04*/
+h1 {
+    color: green;
+}
+
+p {
+    font-style: italic;
+}
+
+/*Ejercicio 05*/
+.titulo {
+    color: red;
+    text-align: center;
+    font-size: 24px;
+}
+
+/*Ejercicio 06*/
+.caja {
+    background: yellow;
+    border: 2px solid blue;
+    padding: 10px;
+    margin: 15px;
+}
+
+/*Ejercicio 07*/
+#parrafo {
+    color: blue;
+    font-weight: bold;
+    border: 3px solid red;
+}
+
+/*Ejercicio 08*/
+.boton_independiente {
+    background-color: green;
+    color: white;
+    border-radius: 15px;
+    padding: 10px;
+}
+
+/*Ejercicio 09*/
+.borde-fondo {
+    border: 2px solid black;
+    background: gray;
+    padding: 20px;
+}
+
+.redondeado {
+    border-radius: 15px;
+}
+
+.sombra {
+    box-shadow: 5px 5px 10px gray;
+}
